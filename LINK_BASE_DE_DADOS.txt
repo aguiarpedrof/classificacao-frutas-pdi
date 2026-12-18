@@ -1,0 +1,24 @@
+Base de Dados Utilizada: Fruits-360 (100x100 RGB JPEG)
+Licença: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Links oficiais da base completa:
+- GitHub: https://github.com/fruits-360/fruits-360-100x100
+- Kaggle: https://www.kaggle.com/datasets/moltean/fruits
+
+Referência bibliográfica:
+H. Muresan and M. Oltean, "Fruit recognition from images using deep learning,"
+Acta Universitatis Sapientiae, Informatica, vol. 10, no. 1, pp. 26-42, 2018.
+arXiv: https://arxiv.org/abs/1712.00580
+
+Classes utilizadas neste trabalho (60 imagens por classe da pasta Training = 300 imagens):
+1. Apple Red 1  (pasta local: dataset/Apple_Red_1)
+2. Banana 1     (pasta local: dataset/Banana_1)
+3. Kiwi 1       (pasta local: dataset/Kiwi_1)
+4. Pear 1       (pasta local: dataset/Pear_1)
+5. Strawberry 1 (pasta local: dataset/Strawberry_1)
+
+Imagens inéditas para teste de classificar_imagem():
+- Pasta 'imagens_novas/' (2 imagens por classe extraídas da pasta oficial Test/ do Fruits-360).
+
+Nota: Conforme orientação do edital, a pasta 'exemplos_base/' neste .zip contém apenas
+algumas imagens de exemplo de cada classe, e não a base completa.
